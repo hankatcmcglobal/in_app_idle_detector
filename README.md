@@ -1,3 +1,7 @@
+![Pub Version](https://img.shields.io/pub/v/in_app_idle_detector.svg)
+![License](https://img.shields.io/github/license/ParthSheth021299/in_app_idle_detector)
+![Platform](https://img.shields.io/badge/platform-flutter-blue)
+
 # 💤 in_app_idle_detector
 
 A lightweight Flutter plugin that detects **user inactivity (idle state)** across all platforms: Android, iOS, Web, Windows, macOS, and Linux.
