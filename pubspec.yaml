@@ -6,8 +6,7 @@ repository: https://github.com/ParthSheth021299/in_app_idle_detector
 issue_tracker: https://github.com/ParthSheth021299/in_app_idle_detector/issues
 
 environment:
-  sdk: ^3.8.1
-  flutter: '>=3.3.0'
+  sdk: '>=3.4.0 <4.0.0'
 
 dependencies:
   flutter:
